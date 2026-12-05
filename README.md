@@ -1,16 +1,17 @@
-## Hi there 👋
+### David Levine Bramante
 
-<!--
-**davidbramante/davidbramante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, [CodexDeus](https://codexdeus.com)** — Independent AI, AGI & Robotics R&D Lab in Austin, TX.
 
-Here are some ideas to get you started:
+I lead research direction and hands-on engineering at CodexDeus, moving from thesis to working systems across autonomous agents, computer vision, local AI compute, and physical-world robotics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Active Builds & Research
+- **Factory Guardian** — Computer vision pipeline turning live facility camera feeds into structured, reviewable operational events.
+- **Beast Mode** — Private personal-intelligence prototype operating from an owner's authorized Apple-device context.
+- **[Topjib](https://www.topjib.com)** — AI-powered boat marketplace, automated valuation engine, and marine market intelligence platform for Austin & Lake Travis.
+- **DavidBramanteAI** — Autonomous MCP agent built for NVIDIA's Live Agent Gauntlet at GTC Washington, D.C. (Final 8).
+
+#### Writing & Links
+- **Lab:** [codexdeus.com](https://codexdeus.com)
+- **Writing:** [Technically David on Substack](https://davidbramante.substack.com)
+- **LinkedIn:** [linkedin.com/in/david-bramante](https://www.linkedin.com/in/david-bramante)
+- **Contact:** [david@codexdeus.com](mailto:david@codexdeus.com)
