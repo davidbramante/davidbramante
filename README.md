@@ -2,11 +2,9 @@
 
 I’m an artist, builder and founder of [CodexDeus](https://www.codexdeus.com), an independent AI and robotics lab in Austin, Texas. **Can I build a robot that sees, thinks and acts on its own?**
 
-[![GitHub’s green contribution calendar showing 6,696 contributions in 2026 through December 29](assets/2026-github-calendar.png)](https://github.com/davidbramante?tab=overview&from=2026-01-01&to=2026-12-29)
+[![David Bramante’s 2026 contribution calendar on GitHub](assets/2026-github-activity.png)](https://github.com/davidbramante)
 
-[![Monthly GitHub contributions in 2026, from 126 in April to 935 in November](assets/2026-github-contributions.png)](https://www.codexdeus.com/blog/2026-my-first-full-year-in-tech)
-
-*I made the monthly chart earlier on December 29, when GitHub showed 6,681 contributions. It showed 6,696 by the time I took the screenshot.*
+[![Monthly GitHub contributions in 2026, from 126 in April to 935 in November](assets/2026-github-contributions.png)](https://www.codexdeus.com/blog/the-deep-end-of-technology)
 
 ## About me
 
@@ -32,7 +30,7 @@ My hunch is that a machine needs experience in the physical world to develop gen
 
 The competition I still think about is the one I lost. [DavidBramanteAI](https://www.codexdeus.com/blog/the-aftermath-the-ai-gauntlet-chapter) made the **final eight in NVIDIA’s Live Agent Gauntlet** and missed the semifinals by 2.20 points. I’d spent two weeks teaching it how to get the right answer. I wish I’d spent a little more time teaching it how to recognize when it already had one.
 
-Read [The Deep End of Technology](https://www.codexdeus.com/blog/2026-my-first-full-year-in-tech) on CodexDeus or [on Substack](https://davidbramante.substack.com/p/the-deep-end-of-technology).
+Read [The Deep End of Technology](https://www.codexdeus.com/blog/the-deep-end-of-technology) on CodexDeus or [on Substack](https://davidbramante.substack.com/p/the-deep-end-of-technology).
 
 ## More from the lab
 
